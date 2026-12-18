@@ -6,3 +6,6 @@ git add (nombre del archivo o "." {sin comillas})
     prepara los cambios de todos los archivos
 git commit -m "nombre"
     guarda los cambios en el historial
+
+
+clip < pc_links.pub
